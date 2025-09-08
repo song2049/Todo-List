@@ -72,3 +72,7 @@ users.title
 users.author...
 
 로컬에 이렇게 저장할테니 이렇게 js로 동적으로 만들어 뿌려
+
+fork 받은 팀원 화면에는 `sync fork`
+=> 포크 받은거 원격 동기화해라
+
